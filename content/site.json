@@ -3,18 +3,22 @@
   "url": "https://shuhaoliao.github.io",
   "tagline": "Robot Learning & Embodied Intelligence",
   "position": "Ph.D. Student · Beihang University",
-  "affiliations": ["Beihang University", "National University of Singapore"],
+  "affiliations": ["Beihang University", "National University of Singapore", "Nanyang Technological University"],
   "email": "lsh_iai@buaa.edu.cn",
   "scholar": "https://scholar.google.com/citations?user=jkdFnxkAAAAJ&hl=en",
   "cv": "",
   "ga4_measurement_id": "G-EE12DFJGWY",
-  "updated": "2026-10-04",
+  "updated": "2026-11-06",
   "bio": [
     [
       {"text": "I am a Ph.D. student at the State Key Laboratory of Complex and Critical Software Environment (SKLCCSE), Beihang University, advised by "},
       {"text": "Wenjun Wu", "url": "http://admire.buaanlsde.cn/"},
-      {"text": " and Jie Luo. In 2025–2026, I am a joint Ph.D. student at the National University of Singapore (NUS), advised by "},
+      {"text": " and Jie Luo. I am a joint Ph.D. student at the National University of Singapore (NUS, 2025–2026), advised by "},
       {"text": "Guillaume Sartoretti", "url": "https://scholar.google.com/citations?user=n7NzZ0sAAAAJ&hl=fr"},
+      {"text": ", and at Nanyang Technological University (NTU Singapore), advised by "},
+      {"text": "Wanhua Li", "url": "https://li-wanhua.github.io/"},
+      {"text": " and "},
+      {"text": "Chen Lv", "url": "https://lvchen.wixsite.com/automan"},
       {"text": "."}
     ],
     "My research focuses on robot learning and embodied intelligence, spanning reinforcement learning, autonomous exploration, legged locomotion, and multi-agent decision-making. I am interested in connecting learning algorithms with reliable behavior on real robots."
