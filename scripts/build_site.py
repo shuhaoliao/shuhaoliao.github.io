@@ -179,7 +179,7 @@ html = f'''<!doctype html>
       <div class="publications">{pubs}</div>
     </section>
     <footer class="footer">
-      <span>© {data['updated'][:4]} {e(data['name'])} <span aria-hidden="true">·</span> Last updated {data['updated'][:7].replace('-', '.')}</span>
+      <span>© {data['updated'][:4]} {e(data['name'])}</span>
       <div class="footer-right"><a href="https://github.com/shuhaoliao/shuhaoliao.github.io" target="_blank" rel="noopener noreferrer">Website source ↗</a><a href="#about">Back to top ↑</a></div>
     </footer>
   </main>

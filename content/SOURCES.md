@@ -13,6 +13,8 @@ Verified on 2026-09-25. This file is an editing reference, not visitor-facing pa
 - Google Scholar, supplied by the author: https://scholar.google.com/citations?user=jkdFnxkAAAAJ&hl=en
 - Wenjun Wu's website, supplied by the author: http://admire.buaanlsde.cn/
 - Guillaume Sartoretti's Scholar profile, supplied by the author: https://scholar.google.com/citations?user=n7NzZ0sAAAAJ&hl=fr
+- On 2026-11-06, the author added joint Ph.D. training at Nanyang Technological University (NTU Singapore), advised by Wanhua Li and Chen Lv. The existing 2025–2026 dates apply to NUS; no NTU training dates were supplied.
+- NTU advisor homepages verified on 2026-11-06: Wanhua Li — https://li-wanhua.github.io/; Chen Lv — https://lvchen.wixsite.com/automan.
 - The provided profile URLs could not be independently fetched during this update (Scholar returned 403/429). The identity and affiliations above come from the author's explicit confirmation. Jie Luo is displayed without a link because none was supplied.
 - Email supplied by the author: lsh_iai@buaa.edu.cn. Display Email, Google Scholar, and GitHub beneath the portrait, in that order. The author requested removal of the public DBLP profile link and repeated name labels in the header and portrait caption. DBLP remains a bibliography source in this editing reference.
 - CV has not been supplied; the optional field remains empty.
