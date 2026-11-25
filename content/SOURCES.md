@@ -17,7 +17,7 @@ Verified on 2026-09-25. This file is an editing reference, not visitor-facing pa
 - NTU advisor homepages verified on 2026-11-06: Wanhua Li — https://li-wanhua.github.io/; Chen Lv — https://lvchen.wixsite.com/automan.
 - The provided profile URLs could not be independently fetched during this update (Scholar returned 403/429). The identity and affiliations above come from the author's explicit confirmation. Jie Luo is displayed without a link because none was supplied.
 - Email supplied by the author: lsh_iai@buaa.edu.cn. Display Email, Google Scholar, and GitHub beneath the portrait, in that order. The author requested removal of the public DBLP profile link and repeated name labels in the header and portrait caption. DBLP remains a bibliography source in this editing reference.
-- CV has not been supplied; the optional field remains empty.
+- Chinese CV supplied by the author on 2026-11-25, copied unchanged to `files/Shuhao_Liao_CV_CN.pdf` for direct URL access and download. At the author's request, no CV link appears on the homepage; the optional `cv` field remains empty.
 
 ## Publications
 
