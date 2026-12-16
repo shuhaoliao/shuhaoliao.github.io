@@ -8,7 +8,7 @@
   "scholar": "https://scholar.google.com/citations?user=jkdFnxkAAAAJ&hl=en",
   "cv": "",
   "ga4_measurement_id": "G-EE12DFJGWY",
-  "updated": "2026-11-06",
+  "updated": "2026-12-16",
   "bio": [
     [
       {"text": "I am a Ph.D. student at the State Key Laboratory of Complex and Critical Software Environment (SKLCCSE), Beihang University, advised by "},
@@ -27,6 +27,8 @@
     {"label": "GitHub", "url": "https://github.com/shuhaoliao"}
   ],
   "news": [
+    {"date": "2026-12", "label": "2026-12", "topic": "autonomous robot exploration", "paper": "FARE", "paper_id": "fare", "venue": "RA-L 2026", "url": "https://arxiv.org/abs/2601.14681", "source": "https://jingsongliang.com/"},
+    {"date": "2026-10", "label": "2026-10", "topic": "self-learning embodied agents", "paper": "RoboFoundry", "paper_id": "robofoundry", "venue": "CL4FMAgents Workshop, NeurIPS 2026", "url": "https://neurips26-cl4fmagents.github.io/", "source": "https://yuxin916.github.io/"},
     {"date": "2026-06", "label": "2026-06", "topic": "vision-based legged locomotion", "paper": "KiVi", "paper_id": "kivi", "venue": "IROS 2026", "url": "https://marmotlab.github.io/kivi-quadruped/", "source": "https://www.marmotlab.org/blog/2026/06/17/IROS2026.html"},
     {"date": "2025-01", "label": "2025-01", "topic": "geometric multi-agent pathfinding", "paper": "SIGMA", "paper_id": "sigma", "venue": "ICRA 2025", "url": "https://arxiv.org/abs/2502.06440", "source": "https://www.marmotlab.org/blog/2025/01/28/ICRA2025.html"},
     {"date": "2023-12", "label": "2023-12", "topic": "partial symmetry in multi-agent reinforcement learning", "paper": "PSE", "paper_id": "pse", "venue": "AAAI 2024", "url": "https://xinyu-site.github.io/PSE/", "source": "https://xinyu-site.github.io/"},
@@ -34,17 +36,17 @@
   ],
   "publications": [
     {
-      "id": "robofoundry", "year": 2026, "venue": "arXiv · 2026", "venue_full": "arXiv preprint arXiv:2609.32862",
+      "id": "robofoundry", "year": 2026, "venue": "CL4FMAgents Workshop, NeurIPS 2026", "venue_full": "NeurIPS 2026 Workshop on Continual Learning in the Era of Foundation Models and Embodied Agents (CL4FMAgents)",
       "title": "RoboFoundry: System-as-Policy Evolution for Self-Learning Embodied Agents",
       "authors": ["Jingsong Liang", "Shuhao Liao", "Shizhe Zhang", "Diyuan Hou", "Yuxin Cai", "Xinjian Deng", "Chengyang He", "Wenhui Huang", "Runjia Tan", "Zhidong Wang", "Lan Yu", "Xuesong Tian", "Guillaume Sartoretti", "Jie Luo", "Yao Mu", "Wenjun Wu", "Wanhua Li", "Chen Lv"],
       "equal_contribution": ["Jingsong Liang", "Shuhao Liao"],
       "description": "Evolving memory and skill systems from execution experience to build self-learning embodied agents across robots.",
       "media": "robofoundry", "video": false, "gif": true,
       "links": [{"label": "Paper", "url": "https://arxiv.org/abs/2609.32862"}, {"label": "Project", "url": "https://jingsongliang.com/robofoundry/"}, {"label": "Code", "url": "https://github.com/robofoundry2026/RoboFoundry"}],
-      "type": "article", "arxiv": "2609.32862"
+      "type": "misc", "arxiv": "2609.32862"
     },
     {
-      "id": "fare", "year": 2026, "venue": "arXiv · 2026", "venue_full": "arXiv preprint arXiv:2601.14681",
+      "id": "fare", "year": 2026, "venue": "RA-L · 2026", "venue_full": "IEEE Robotics and Automation Letters",
       "title": "FARE: Fast-Slow Agentic Robotic Exploration",
       "authors": ["Shuhao Liao", "Xuxin Lv", "Jeric Lew", "Shizhe Zhang", "Jingsong Liang", "Peizhuo Li", "Yuhong Cao", "Wenjun Wu", "Guillaume Sartoretti"],
       "description": "Connecting language-based global reasoning with reactive local control for autonomous exploration.",
@@ -78,6 +80,16 @@
       "media": "kivi", "video": true,
       "links": [{"label": "Paper", "url": "https://arxiv.org/abs/2509.23650"}, {"label": "Project", "url": "https://marmotlab.github.io/kivi-quadruped/"}],
       "type": "inproceedings", "arxiv": "2509.23650"
+    },
+    {
+      "id": "header", "year": 2025, "venue": "arXiv · 2025", "venue_full": "arXiv preprint arXiv:2510.15679",
+      "title": "HEADER: Hierarchical Robot Exploration via Attention-Based Deep Reinforcement Learning with Expert-Guided Reward",
+      "authors": ["Yuhong Cao", "Yizhuo Wang", "Jingsong Liang", "Shuhao Liao", "Yifeng Zhang", "Peizhuo Li", "Guillaume Sartoretti"],
+      "award": "Best Paper Award, Active Perception Workshop, IROS 2025 (short version)",
+      "description": "Learning where to explore next in large, unfamiliar environments using hierarchical maps and an expert-guided reward.",
+      "media": "header", "video": true,
+      "links": [{"label": "Paper", "url": "https://arxiv.org/pdf/2510.15679"}, {"label": "Code", "url": "https://github.com/marmotlab/ARiADNE2-ROS-Planner"}],
+      "type": "article", "arxiv": "2510.15679"
     },
     {
       "id": "sigma", "year": 2025, "venue": "ICRA · 2025", "venue_full": "IEEE International Conference on Robotics and Automation",

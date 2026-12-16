@@ -11,6 +11,7 @@ data = json.loads((ROOT / 'content/site.json').read_text(encoding='utf-8'))
 e = escape
 ARROW = '<svg aria-hidden="true" viewBox="0 0 24 24"><path d="M7 17 17 7M7 7h10v10"/></svg>'
 PAPER = '<svg aria-hidden="true" viewBox="0 0 24 24"><path d="M14 3H5v18h14V8zM14 3v5h5M8 12h8M8 16h6"/></svg>'
+MEDAL = '<svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="8" r="6"/><path d="m8 13-2 9 6-3 6 3-2-9"/></svg>'
 
 
 @lru_cache(maxsize=None)
@@ -50,7 +51,7 @@ def bio_paragraph(paragraph):
 
 def bibtex(p):
     authors = ' and '.join(f"{a.rsplit(' ', 1)[1]}, {a.rsplit(' ', 1)[0]}" for a in p['authors'])
-    venue_key = 'booktitle' if p['type'] == 'inproceedings' else 'journal'
+    venue_key = {'inproceedings': 'booktitle', 'article': 'journal', 'misc': 'howpublished'}[p['type']]
     fields = {'title': '{' + p['title'] + '}', 'author': authors, venue_key: p['venue_full'], 'year': str(p['year'])}
     if p.get('doi'):
         fields['doi'] = p['doi']
@@ -77,13 +78,14 @@ def publication(p):
         + ('<sup>*</sup>' if a in equal_contribution else '')
         for a in p['authors']
     )
+    award = f'\n        <p class="paper-award">{MEDAL}{e(p["award"])}</p>' if p.get('award') else ''
     links = ''.join(link(l['url'], l['label'], PAPER if l['label'] == 'Paper' else ARROW) for l in p['links'])
     return f'''<article class="publication" id="{p['id']}" aria-labelledby="title-{p['id']}">
       <figure class="preview">{media}<span class="media-label">{e(p['id'].upper())}</span></figure>
       <div class="paper-content">
         <span class="venue">{e(p['venue'])}</span>
         <h3 id="title-{p['id']}">{link(p['links'][0]['url'], p['title'])}</h3>
-        <p class="authors">{authors}</p>
+        <p class="authors">{authors}</p>{award}
         <p class="paper-desc">{e(p['description'])}</p>
         <div class="paper-links">{links}</div>
       </div>
