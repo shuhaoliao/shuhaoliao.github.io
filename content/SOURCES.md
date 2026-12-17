@@ -22,7 +22,7 @@ Verified on 2026-09-25. This file is an editing reference, not visitor-facing pa
 
 | Work | Author/title source | Displayed venue/status | Additional source |
 | --- | --- | --- | --- |
-| RoboFoundry | https://arxiv.org/abs/2609.32862 | CL4FMAgents Workshop, NeurIPS 2026 | Author confirmation and https://neurips26-cl4fmagents.github.io/ (non-archival workshop). The linked preprint supplies the author list. |
+| RoboFoundry | https://arxiv.org/abs/2609.32862 | ICLR 2027 · CL4FMAgents Workshop, NeurIPS 2026 | The author confirmed ICLR 2027 acceptance on 2026-12-17. The earlier [workshop](https://neurips26-cl4fmagents.github.io/) was non-archival. The linked preprint supplies the author list. |
 | FARE | https://arxiv.org/abs/2601.14681 | RA-L, 2026 | Author-confirmed acceptance year. The paper link points to the preprint. |
 | GPO | https://arxiv.org/abs/2601.20668 | arXiv, 2026 | First submission: 28 Jan 2026 |
 | TAGA | https://arxiv.org/abs/2606.05880 | arXiv, 2026 | https://marmotlab.github.io/taga-humanoid/ labels this work Under Review |
@@ -42,6 +42,7 @@ HEADER uses the seven-author preprint for the citation. The award wording follow
 
 News follows the concise date/topic/acceptance format requested from https://wangzy22.github.io/. Only accepted papers are listed.
 
+- **RoboFoundry — 2026-12, ICLR 2027:** the author confirmed acceptance on 17 December 2026. The news date reflects the month of that confirmation.
 - **FARE — 2026-12, RA-L 2026:** coauthor Jingsong Liang announced acceptance on 7 December 2026 at https://jingsongliang.com/.
 - **RoboFoundry — 2026-10, CL4FMAgents Workshop, NeurIPS 2026:** coauthor Yuxin Cai announced acceptance in October 2026 at https://yuxin916.github.io/.
 - **KiVi — 2026-06, IROS 2026:** the lab's acceptance announcement on 17 June 2026 names KiVi: https://www.marmotlab.org/blog/2026/06/17/IROS2026.html
